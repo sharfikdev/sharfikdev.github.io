@@ -1,0 +1,4 @@
+botle=0;
+truth=0;
+impostor=0;
+x2merge=0;
