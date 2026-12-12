@@ -1,77 +1,275 @@
-PRIVACY POLICY
-Effective Date: November 27, 2026
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Truth or Dare (com.sharfikdev.truthordare)</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #222;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 24px 16px;
+            background-color: #fafafa;
+        }
+        .container {
+            background: #ffffff;
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        h1 { font-size: 1.8em; margin-bottom: 0.2em; color: #111; }
+        h2 { font-size: 1.25em; margin-top: 1.6em; color: #222; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+        .meta { color: #666; font-size: 0.9em; margin-bottom: 1.5em; }
+        .tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 12px;
+        }
+        .tab-btn {
+            background: #f0f0f0;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9em;
+            color: #444;
+        }
+        .tab-btn.active {
+            background: #1a73e8;
+            color: #fff;
+        }
+        .lang-section { display: none; }
+        .lang-section.active { display: block; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        code { background: #f4f4f4; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+        a { color: #1a73e8; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #eee; font-size: 0.85em; color: #777; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Политика конфиденциальности / Privacy Policy</h1>
+    <div class="meta">App ID: <code>com.sharfikdev.truthordare</code> &bull; Effective Date: December 12, 2026</div>
 
-This Privacy Policy explains how information is handled when you use the mobile application "Truth or Dare" (hereinafter referred to as the "Application").
+    <div class="tabs">
+        <button class="tab-btn active" onclick="showLang('ru', this)">RU</button>
+        <button class="tab-btn" onclick="showLang('en', this)">EN</button>
+        <button class="tab-btn" onclick="showLang('de', this)">DE</button>
+        <button class="tab-btn" onclick="showLang('es', this)">ES</button>
+        <button class="tab-btn" onclick="showLang('fr', this)">FR</button>
+    </div>
 
-1. OVERVIEW
-1.1. We respect your privacy and are committed to protecting it. The Application is designed to minimize data collection and operates primarily offline on your device.
-1.2. By downloading and using the Application, you agree to the terms of this Privacy Policy.
+    <!-- RUSSIAN -->
+    <div id="lang-ru" class="lang-section active">
+        <p>Настоящая Политика конфиденциальности описывает порядок обработки и защиты информации при использовании мобильного приложения <strong>«Правда или действие»</strong> (пакет <code>com.sharfikdev.truthordare</code>, далее — «Приложение»).</p>
 
-2. INFORMATION WE COLLECT AND HOW WE USE IT
-2.1. Locally Stored Data:
-Player names, gender selections, sound and vibration preferences, interface language, and temporary VIP status are stored strictly locally on your device (via localStorage). This information is never transmitted to our servers and cannot be accessed by the developer.
-2.2. Personal Information:
-The developer does not require, collect, or store any personally identifiable information (such as your real name, phone number, email address, contacts, or precise GPS location).
+        <h2>1. Общие положения и локальное хранение данных</h2>
+        <ul>
+            <li><strong>1.1.</strong> Мы уважаем вашу конфиденциальность. Приложение <strong>не собирает, не хранит и не передает на личные серверы разработчика</strong> ваши персональные или финансовые данные (ФИО, номер телефона, платежные реквизиты, контакты или точное GPS-местоположение).</li>
+            <li><strong>1.2.</strong> Игровые данные (введенные имена игроков, выбор пола, настройки звука и вибрации, выбранный язык интерфейса, а также статус временного VIP-доступа) сохраняются исключительно локально на вашем устройстве (с использованием технологии <code>localStorage</code>) и недоступны разработчику.</li>
+        </ul>
 
-3. ADVERTISING AND THIRD-PARTY SERVICES
-3.1. The Application integrates the Yandex Mobile Ads SDK and Appodeal SDK to display optional Rewarded Video advertisements.
-3.2. To serve and measure advertisements, the third-party ad provider (Yandex) may automatically collect certain non-personal technical data from your device, including:
-- Device Advertising ID (Google Advertising ID / AAID);
-- IP address and coarse location (country/city level);
-- Device model, operating system version, system language, and screen resolution;
-- Ad interaction and performance metrics.
-3.3. For more details on how Yandex processes data, please review the Yandex Privacy Policy: https://yandex.ru/legal/confidential/
- Appodeal Privacy Policy https://appodeal.com/privacy-policy/
+        <h2>2. Аналитика и диагностика (AppMetrica)</h2>
+        <p>Для улучшения стабильности Приложения и анализа популярности игровых режимов интегрирован аналитический сервис <strong>AppMetrica SDK</strong> (ООО «Яндекс»). Политика конфиденциальности: <a href="https://yandex.ru/legal/confidential/" target="_blank">https://yandex.ru/legal/confidential/</a>.</p>
+        <p>AppMetrica автоматически и при совершении игровых действий собирает и обрабатывает следующие обезличенные данные:</p>
+        <ul>
+            <li><strong>Идентификаторы и технические данные устройства:</strong> рекламный идентификатор (Advertising ID), модель устройства, версия ОС, язык системы, разрешение экрана и IP-адрес (для определения региона).</li>
+            <li><strong>Сведения о работе приложения и сбоях:</strong> журналы ошибок (Crash logs) и диагностические показатели производительности.</li>
+            <li><strong>История действий в приложении:</strong> обезличенные внутриигровые события (выбор категорий вопросов и действий, запуск раундов, изменение настроек игры и интерфейса).</li>
+        </ul>
+        <p>Данные передаются в зашифрованном виде и используются исключительно в целях аналитики, исправления ошибок и улучшения игрового процесса. Финансовые данные и история покупок не собираются.</p>
 
-4. AGE RATING AND CHILDREN'S PRIVACY
-4.1. The Application is intended for users aged 16 and older (16+). We do not knowingly collect any personal information from children under the age of 16.
+        <h2>3. Реклама и сторонние сервисы (Яндекс и Appodeal)</h2>
+        <p>Для показа добровольной рекламы с вознаграждением (Rewarded Video) и поддержания бесплатного доступа к функциям игры в Приложении используются сторонние рекламные SDK: <strong>Рекламная сеть Яндекса (Yandex Mobile Ads SDK)</strong> и платформа рекламной медиации <strong>Appodeal SDK</strong> (без использования рекламной сети Google AdMob).</p>
+        <p>При запросе и показе рекламных объявлений указанные партнеры (ООО «Яндекс» и Appodeal Inc.) могут автоматически собирать и обрабатывать обезличенные технические данные устройства (рекламный идентификатор Google Advertising ID / AAID, IP-адрес для определения страны или города, модель устройства, версию ОС, язык системы, метрики взаимодействия с рекламой и диагностику работы SDK) в целях подбора релевантной рекламы и защиты от мошенничества.</p>
+        <ul>
+            <li>Политика конфиденциальности Яндекса: <a href="https://yandex.ru/legal/confidential/" target="_blank">https://yandex.ru/legal/confidential/</a></li>
+            <li>Политика конфиденциальности Appodeal: <a href="https://appodeal.com/privacy-policy/" target="_blank">https://appodeal.com/privacy-policy/</a></li>
+        </ul>
 
-5. DATA RETENTION AND DELETION
-5.1. Because all gameplay settings are stored locally on your device, you can delete all associated data at any time by clearing the Application's storage/cache in your device settings or uninstalling the Application.
+        <h2>4. Возрастные ограничения (16+)</h2>
+        <p>Приложение предназначено для пользователей старше 16 лет (16+). Мы сознательно не собираем и не обрабатываем информацию от детей младше 16 лет.</p>
 
-6. CHANGES TO THIS PRIVACY POLICY
-6.1. We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.
+        <h2>5. Хранение и удаление данных</h2>
+        <p>Все локальные игровые настройки и прогресс можно в любой момент полностью удалить, очистив данные Приложения в настройках смартфона или удалив Приложение. Вы также можете сбросить или ограничить использование рекламного идентификатора (Advertising ID) в настройках конфиденциальности вашего устройства Android.</p>
 
-7. CONTACT US
-If you have any questions regarding this Privacy Policy, please contact us at: [Your Contact Email].
+        <h2>6. Изменения и контактная информация</h2>
+        <p>Мы оставляем за собой право периодически обновлять настоящую Политику конфиденциальности. По всем вопросам, связанным с конфиденциальностью и обработкой данных, свяжитесь с разработчиком по электронной почте: <a href="mailto:sharfik.dev@gmail.com"><strong>sharfik.dev@gmail.com</strong></a>.</p>
+    </div>
 
+    <!-- ENGLISH -->
+    <div id="lang-en" class="lang-section">
+        <p>This Privacy Policy explains how information is handled when you use the mobile application <strong>"Truth or Dare"</strong> (package <code>com.sharfikdev.truthordare</code>, hereinafter referred to as the "Application").</p>
 
+        <h2>1. Overview and Local Data Storage</h2>
+        <ul>
+            <li><strong>1.1.</strong> We respect your privacy. The Application <strong>does not collect, store, or transmit personal or financial data to developer-owned servers</strong> (such as real names, phone numbers, payment details, contacts, or precise GPS location).</li>
+            <li><strong>1.2.</strong> Gameplay settings (player names, gender selections, sound and vibration preferences, interface language, and temporary VIP status) are stored strictly locally on your device (via <code>localStorage</code>) and cannot be accessed by the developer.</li>
+        </ul>
 
+        <h2>2. Analytics and Diagnostics (AppMetrica)</h2>
+        <p>To improve app stability and understand how game modes are used, the Application integrates <strong>AppMetrica SDK</strong> (Yandex LLC). Privacy Policy: <a href="https://yandex.com/legal/confidential/" target="_blank">https://yandex.com/legal/confidential/</a>.</p>
+        <p>AppMetrica automatically and upon gameplay actions collects and processes the following non-personal data:</p>
+        <ul>
+            <li><strong>Device Identifiers and Technical Info:</strong> Device Advertising ID, device model, OS version, system language, screen resolution, and IP address (for coarse geolocation).</li>
+            <li><strong>App Info and Performance:</strong> Crash logs and diagnostic performance metrics.</li>
+            <li><strong>App Activity:</strong> Anonymized in-game events (deck/mode selection, round starts, and in-app settings changes).</li>
+        </ul>
+        <p>All collected data is encrypted in transit and used strictly for analytics, debugging, and improving user experience. Financial data and purchase history are not collected.</p>
 
-ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ
-Дата вступления в силу: 27 ноября 2026 г.
+        <h2>3. Advertising and Third-Party Services (Yandex &amp; Appodeal)</h2>
+        <p>The Application integrates third-party advertising SDKs — <strong>Yandex Mobile Ads SDK</strong> and the <strong>Appodeal SDK</strong> ad mediation platform (configured without Google AdMob) — to display optional Rewarded Video advertisements.</p>
+        <p>To serve ads, measure performance, and prevent fraud, these advertising partners (Yandex LLC and Appodeal Inc.) may automatically collect and process non-personal technical data (Device Advertising ID / AAID, IP address for country/city-level geolocation, device model, OS version, system language, ad interaction metrics, and SDK diagnostic data).</p>
+        <ul>
+            <li>Yandex Privacy Policy: <a href="https://yandex.com/legal/confidential/" target="_blank">https://yandex.com/legal/confidential/</a></li>
+            <li>Appodeal Privacy Policy: <a href="https://appodeal.com/privacy-policy/" target="_blank">https://appodeal.com/privacy-policy/</a></li>
+        </ul>
 
-Настоящая Политика конфиденциальности описывает порядок обработки и защиты информации при использовании мобильного приложения «Правда или действие» (далее — «Приложение»).
+        <h2>4. Age Rating and Children's Privacy (16+)</h2>
+        <p>The Application is intended for users aged 16 and older (16+). We do not knowingly collect any personal information from children under the age of 16.</p>
 
-1. ОБЩИЕ ПОЛОЖЕНИЯ
-1.1. Мы уважаем вашу конфиденциальность и стремимся обеспечить безопасность ваших данных. Приложение разработано таким образом, чтобы минимизировать сбор любой информации о пользователях.
-1.2. Используя Приложение, вы соглашаетесь с условиями настоящей Политики конфиденциальности. Если вы не согласны с данными условиями, пожалуйста, прекратите использование Приложения.
+        <h2>5. Data Retention and Deletion</h2>
+        <p>You can delete all locally stored gameplay data at any time by clearing the Application's storage/cache in your device settings or uninstalling the Application. You can also reset or opt out of personalized ads via your Android device's Advertising ID settings.</p>
 
-2. КАКИЕ ДАННЫЕ МЫ СОБИРАЕМ И КАК ИХ ИСПОЛЬЗУЕМ
-2.1. Локальные данные приложения:
-Введенные вами имена игроков, выбор пола игроков, настройки звука, вибрации, выбранный язык интерфейса, а также статус временного VIP-доступа сохраняются исключительно локально на вашем устройстве (с использованием технологии localStorage). Эти данные не передаются на наши серверы и не доступны разработчику.
-2.2. Персональные данные:
-Разработчик Приложения не запрашивает, не собирает и не хранит ваши персональные данные (такие как ФИО, номер телефона, адрес электронной почты, точное местоположение или контакты).
+        <h2>6. Changes and Contact Us</h2>
+        <p>We may update this Privacy Policy from time to time. If you have any questions regarding privacy or data handling, please contact us at: <a href="mailto:sharfik.dev@gmail.com"><strong>sharfik.dev@gmail.com</strong></a>.</p>
+    </div>
 
-3. РЕКЛАМА И СТОРОННИЕ СЕРВИСЫ (РСЯ)
-3.1. В Приложении используется рекламный модуль Рекламной сети Яндекса (Yandex Mobile Ads SDK) для показа добровольной рекламы с вознаграждением (Rewarded Video).
-3.2. При запросе и показе рекламных объявлений сторонний поставщик (ООО «Яндекс») может автоматически собирать обезличенные технические данные устройства в соответствии со своей Политикой конфиденциальности, включая:
-- рекламный идентификатор устройства (Google Advertising ID / AAID);
-- IP-адрес и приблизительное местоположение (на уровне страны или города);
-- модель устройства, версию операционной системы, язык системы и параметры экрана;
-- информацию о взаимодействии с рекламными объявлениями.
-3.3. Подробнее об обработке данных сервисами Яндекса можно ознакомиться в Политике конфиденциальности Яндекса: https://yandex.ru/legal/confidential/
-3.4 Appodeal имеет свою политику конфидинциальности https://appodeal.com/privacy-policy/
+    <!-- GERMAN -->
+    <div id="lang-de" class="lang-section">
+        <p>Diese Datenschutzerklärung erläutert, wie Informationen bei der Nutzung der mobilen Anwendung <strong>„Wahrheit oder Pflicht“ (Truth or Dare)</strong> (Paket <code>com.sharfikdev.truthordare</code>) verarbeitet werden.</p>
 
-4. ВОЗРАСТНЫЕ ОГРАНИЧЕНИЯ
-4.1. Приложение предназначено для пользователей старше 16 лет (16+). Мы сознательно не собираем информацию от детей младше 16 лет.
+        <h2>1. Allgemeine Bestimmungen und lokale Datenspeicherung</h2>
+        <ul>
+            <li><strong>1.1.</strong> Die Anwendung <strong>erhebt, speichert oder überträgt keine personenbezogenen oder finanziellen Daten an Server des Entwicklers</strong> (wie echte Namen, Telefonnummern, Zahlungsdaten oder genaue GPS-Standorte).</li>
+            <li><strong>1.2.</strong> Spieleinstellungen (eingegebene Spielernamen, Geschlechtsauswahl, Ton- und Vibrationseinstellungen, Sprache und temporärer VIP-Status) werden ausschließlich lokal auf Ihrem Gerät (<code>localStorage</code>) gespeichert.</li>
+        </ul>
 
-5. БЕЗОПАСНОСТЬ ДАННЫХ
-5.1. Поскольку все игровые настройки хранятся локально на вашем устройстве, вы можете в любой момент полностью удалить их, очистив кэш и данные Приложения в настройках вашего смартфона или удалив Приложение.
+        <h2>2. Analyse und Diagnose (AppMetrica)</h2>
+        <p>Zur Verbesserung der App-Stabilität und Analyse von Spielereignissen nutzt die Anwendung das <strong>AppMetrica SDK</strong> (Yandex LLC). Datenschutzerklärung: <a href="https://yandex.com/legal/confidential/" target="_blank">https://yandex.com/legal/confidential/</a>.</p>
+        <p>AppMetrica erfasst folgende anonymisierte Daten:</p>
+        <ul>
+            <li><strong>Gerätekennungen und technische Daten:</strong> Werbe-ID (Advertising ID), Gerätemodell, Betriebssystemversion, Systemsprache, Bildschirmauflösung und IP-Adresse (zur groben Standortbestimmung).</li>
+            <li><strong>App-Leistung und Fehlerberichte:</strong> Absturzprotokolle (Crash Logs) und Diagnosedaten.</li>
+            <li><strong>App-Aktivitäten:</strong> Anonymisierte Spielereignisse (Auswahl von Spielmodi, Rundenstarts und Einstellungsänderungen).</li>
+        </ul>
+        <p>Die Daten werden verschlüsselt übertragen und dienen ausschließlich Analysezwecken. Finanzdaten werden nicht erhoben.</p>
 
-6. ИЗМЕНЕНИЯ В ПОЛИТИКЕ КОНФИДЕНЦИАЛЬНОСТИ
-6.1. Мы оставляем за собой право периодически обновлять настоящую Политику конфиденциальности. Актуальная версия всегда доступна по текущей ссылке.
+        <h2>3. Werbedienste von Drittanbietern (Yandex &amp; Appodeal)</h2>
+        <p>Zur Anzeige freiwilliger Rewarded-Video-Werbung nutzt die Anwendung das <strong>Yandex Mobile Ads SDK</strong> und die Werbemediationsplattform <strong>Appodeal SDK</strong> (ohne Google AdMob).</p>
+        <p>Diese Werbepartner können automatisch nicht-personenbezogene technische Daten (Werbe-ID des Geräts, IP-Adresse zur groben Standortbestimmung, Gerätemodell, Betriebssystemversion und Werbe-Interaktionsmetriken) erfassen, um Anzeigen bereitzustellen und Betrug zu verhindern.</p>
+        <ul>
+            <li>Yandex Datenschutzerklärung: <a href="https://yandex.com/legal/confidential/" target="_blank">https://yandex.com/legal/confidential/</a></li>
+            <li>Appodeal Datenschutzerklärung: <a href="https://appodeal.com/privacy-policy/" target="_blank">https://appodeal.com/privacy-policy/</a></li>
+        </ul>
 
-7. КОНТАКТНАЯ ИНФОРМАЦИЯ
-Если у вас возникли вопросы или предложения по поводу настоящей Политики конфиденциальности, пожалуйста, свяжитесь с разработчиком по электронной почте: [Ваш Email для связи].
+        <h2>4. Altersfreigabe (16+)</h2>
+        <p>Diese Anwendung richtet sich an Nutzer ab 16 Jahren (16+). Wir erfassen wissentlich keine Daten von Kindern unter 16 Jahren.</p>
 
+        <h2>5. Datenspeicherung und -löschung</h2>
+        <p>Alle lokalen Spieldaten können jederzeit durch Löschen des App-Speichers in den Geräteeinstellungen oder durch Deinstallation der App entfernt werden. Zudem können Sie die Werbe-ID in Ihren Android-Datenschutzeinstellungen zurücksetzen.</p>
+
+        <h2>6. Kontakt</h2>
+        <p>Bei Fragen zum Datenschutz kontaktieren Sie bitte den Entwickler unter: <a href="mailto:sharfik.dev@gmail.com"><strong>sharfik.dev@gmail.com</strong></a>.</p>
+    </div>
+
+    <!-- SPANISH -->
+    <div id="lang-es" class="lang-section">
+        <p>Esta Política de Privacidad describe cómo se gestiona la información al utilizar la aplicación móvil <strong>«Verdad o Reto» (Truth or Dare)</strong> (paquete <code>com.sharfikdev.truthordare</code>).</p>
+
+        <h2>1. Disposiciones generales y almacenamiento local</h2>
+        <ul>
+            <li><strong>1.1.</strong> La aplicación <strong>no recopila, almacena ni transmite datos personales o financieros a servidores propios del desarrollador</strong> (como nombres reales, teléfonos, datos de pago o ubicación GPS exacta).</li>
+            <li><strong>1.2.</strong> La configuración del juego (nombres de los jugadores, selección de género, preferencias de sonido y vibración, idioma y estado VIP temporal) se guarda únicamente de forma local en su dispositivo (<code>localStorage</code>).</li>
+        </ul>
+
+        <h2>2. Analítica y diagnóstico (AppMetrica)</h2>
+        <p>Para mejorar la estabilidad del juego y analizar el uso de los modos de juego, la aplicación integra el servicio <strong>AppMetrica SDK</strong> (Yandex LLC). Política de privacidad: <a href="https://yandex.com/legal/confidential/" target="_blank">https://yandex.com/legal/confidential/</a>.</p>
+        <p>AppMetrica recopila automáticamente los siguientes datos no personales:</p>
+        <ul>
+            <li><strong>Identificadores y datos técnicos del dispositivo:</strong> ID de publicidad (Advertising ID), modelo del dispositivo, versión del sistema operativo, idioma, resolución de pantalla y dirección IP aproximada.</li>
+            <li><strong>Rendimiento de la aplicación:</strong> Registros de fallos (Crash logs) y datos de diagnóstico.</li>
+            <li><strong>Actividad en la aplicación:</strong> Eventos dentro del juego (selección de modos, inicio de rondas y cambios en la configuración).</li>
+        </ul>
+        <p>Los datos se transmiten cifrados y se utilizan únicamente con fines analíticos. No se recopilan datos financieros.</p>
+
+        <h2>3. Servicios publicitarios de terceros (Yandex y Appodeal)</h2>
+        <p>Para mostrar vídeos con recompensa opcionales (Rewarded Video), la aplicación utiliza <strong>Yandex Mobile Ads SDK</strong> y la plataforma de mediación publicitaria <strong>Appodeal SDK</strong> (configurada sin Google AdMob).</p>
+        <p>Estos socios publicitarios pueden recopilar automáticamente datos técnicos no personales (ID de publicidad del dispositivo, dirección IP aproximada, modelo del dispositivo, versión del sistema operativo y métricas de interacción con anuncios) para mostrar publicidad y prevenir el fraude.</p>
+        <ul>
+            <li>Política de privacidad de Yandex: <a href="https://yandex.com/legal/confidential/" target="_blank">https://yandex.com/legal/confidential/</a></li>
+            <li>Política de privacidad de Appodeal: <a href="https://appodeal.com/privacy-policy/" target="_blank">https://appodeal.com/privacy-policy/</a></li>
+        </ul>
+
+        <h2>4. Clasificación por edad (16+)</h2>
+        <p>Esta aplicación está destinada a mayores de 16 años (16+). No recopilamos intencionadamente información personal de menores de 16 años.</p>
+
+        <h2>5. Conservación y eliminación de datos</h2>
+        <p>Puede eliminar todos los datos locales del juego en cualquier momento borrando el almacenamiento de la aplicación en los ajustes de su dispositivo o desinstalándola. También puede restablecer el ID de publicidad en los ajustes de privacidad de Android.</p>
+
+        <h2>6. Contacto</h2>
+        <p>Si tiene alguna pregunta sobre esta Política de Privacidad, póngase en contacto con nosotros en: <a href="mailto:sharfik.dev@gmail.com"><strong>sharfik.dev@gmail.com</strong></a>.</p>
+    </div>
+
+    <!-- FRENCH -->
+    <div id="lang-fr" class="lang-section">
+        <p>La présente Politique de confidentialité explique la manière dont les informations sont traitées lorsque vous utilisez l'application mobile <strong>« Action ou Vérité » (Truth or Dare)</strong> (package <code>com.sharfikdev.truthordare</code>).</p>
+
+        <h2>1. Dispositions générales et stockage local</h2>
+        <ul>
+            <li><strong>1.1.</strong> L'application <strong>ne collecte, ne stocke ni ne transmet aucune donnée personnelle ou financière vers les serveurs propres du développeur</strong> (noms réels, numéros de téléphone, informations de paiement ou position GPS précise).</li>
+            <li><strong>1.2.</strong> Les paramètres de jeu (noms des joueurs, sélection du genre, préférences de son et de vibration, langue et statut VIP temporaire) sont enregistrés uniquement localement sur votre appareil (<code>localStorage</code>).</li>
+        </ul>
+
+        <h2>2. Analytique et diagnostic (AppMetrica)</h2>
+        <p>Pour améliorer la stabilité de l'application et analyser les événements de jeu, l'application intègre le service <strong>AppMetrica SDK</strong> (Yandex LLC). Politique de confidentialité : <a href="https://yandex.com/legal/confidential/" target="_blank">https://yandex.com/legal/confidential/</a>.</p>
+        <p>AppMetrica collecte automatiquement les données techniques non personnelles suivantes :</p>
+        <ul>
+            <li><strong>Identifiants et données techniques de l'appareil :</strong> identifiant publicitaire (Advertising ID), modèle d'appareil, version du système d'exploitation, langue, résolution d'écran et adresse IP approximative.</li>
+            <li><strong>Performances de l'application :</strong> journaux de plantage (Crash logs) et données de diagnostic.</li>
+            <li><strong>Activité dans l'application :</strong> événements de jeu anonymisés (sélection des modes, lancement des tours et modifications des paramètres).</li>
+        </ul>
+        <p>Les données sont chiffrées lors de leur transfert et utilisées uniquement à des fins d'analyse. Aucune donnée financière n'est collectée.</p>
+
+        <h2>3. Services publicitaires tiers (Yandex et Appodeal)</h2>
+        <p>Pour afficher des vidéos récompensées facultatives (Rewarded Video), l'application intègre <strong>Yandex Mobile Ads SDK</strong> et la plateforme de médiation publicitaire <strong>Appodeal SDK</strong> (configurée sans Google AdMob).</p>
+        <p>Ces partenaires publicitaires peuvent collecter automatiquement des données techniques non personnelles (identifiant publicitaire de l'appareil, adresse IP approximative, modèle d'appareil, version du système et statistiques d'interaction publicitaire) afin de diffuser des annonces et de prévenir la fraude.</p>
+        <ul>
+            <li>Politique de confidentialité de Yandex : <a href="https://yandex.com/legal/confidential/" target="_blank">https://yandex.com/legal/confidential/</a></li>
+            <li>Politique de confidentialité d'Appodeal : <a href="https://appodeal.com/privacy-policy/" target="_blank">https://appodeal.com/privacy-policy/</a></li>
+        </ul>
+
+        <h2>4. Limite d'âge (16+)</h2>
+        <p>Cette application est destinée aux personnes âgées de 16 ans et plus (16+). Nous ne collectons pas sciemment de données personnelles auprès d'enfants de moins de 16 ans.</p>
+
+        <h2>5. Conservation et suppression des données</h2>
+        <p>Vous pouvez supprimer toutes les données de jeu locales à tout moment en effaçant le stockage de l'application dans les paramètres de votre appareil ou en la désinstallant. Vous pouvez également réinitialiser votre identifiant publicitaire dans les paramètres de confidentialité Android.</p>
+
+        <h2>6. Contact</h2>
+        <p>Pour toute question concernant cette Politique de confidentialité, veuillez nous contacter à l'adresse : <a href="mailto:sharfik.dev@gmail.com"><strong>sharfik.dev@gmail.com</strong></a>.</p>
+    </div>
+
+    <footer>
+        &copy; 2026 Truth or Dare (com.sharfikdev.truthordare). All rights reserved.
+    </footer>
+</div>
+
+<script>
+    function showLang(lang, btn) {
+        document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+        document.getElementById('lang-' + lang).classList.add('active');
+        btn.classList.add('active');
+    }
+</script>
+</body>
+</html>
