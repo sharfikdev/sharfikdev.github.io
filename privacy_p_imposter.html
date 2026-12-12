@@ -1,223 +1,311 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Find the Impostor / Политика конфиденциальности — Найди импостера</title>
-<style>
-  :root{--bg:#0A0C16;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.12);--ink:#E7E9F5;--ink2:#A6ABC8;--vio:#A855F7;--ind:#818CF8}
-  *{box-sizing:border-box}
-  body{margin:0;background:radial-gradient(90% 40% at 50% 0%,rgba(139,92,246,.16),transparent 70%),var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.62}
-  .wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
-  header{text-align:center;padding:26px 0 8px}
-  .key{width:64px;height:64px;filter:drop-shadow(0 0 14px rgba(168,85,247,.55))}
-  h1{font-size:26px;margin:10px 0 4px}
-  .sub{color:var(--ink2);font-size:14px}
-  .langbar{display:flex;gap:10px;justify-content:center;margin:18px 0 6px;position:sticky;top:0;z-index:5;background:rgba(10,12,22,.9);padding:10px;border-radius:14px;border:1px solid var(--line)}
-  .langbar button{font:inherit;font-weight:700;padding:9px 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-  .langbar button.on{border-color:rgba(168,85,247,.65);background:rgba(139,92,246,.18)}
-  .note{font-size:12.5px;color:var(--ink2);text-align:center;margin:6px 0 22px}
-  h2{font-size:19px;margin:34px 0 10px;color:#D6CFF7}
-  h2 .n{color:var(--vio);margin-right:8px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:12px 0}
-  ul{margin:8px 0;padding-left:22px}
-  li{margin:5px 0}
-  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
-  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
-  th{background:rgba(139,92,246,.14);font-weight:700}
-  a{color:#B9A6FF}
-  .mail{color:#FCD34D;font-weight:700}
-  .foot{margin-top:44px;color:var(--ink2);font-size:13px;text-align:center;border-top:1px solid var(--line);padding-top:18px}
-  /* language visibility: without JS both are shown */
-  body.only-ru [lang=en],body.only-en [lang=ru]{display:none}
-  @media print{body{background:#fff;color:#111}.langbar{display:none}.card{border-color:#ddd}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Find the Impostor (com.sharfikdev.imposter)</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #222;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 24px 16px;
+            background-color: #fafafa;
+        }
+        .container {
+            background: #ffffff;
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        h1 { font-size: 1.8em; margin-bottom: 0.2em; color: #111; }
+        h2 { font-size: 1.25em; margin-top: 1.6em; color: #222; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+        .meta { color: #666; font-size: 0.9em; margin-bottom: 1.5em; }
+        .tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 12px;
+        }
+        .tab-btn {
+            background: #f0f0f0;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9em;
+            color: #444;
+        }
+        .tab-btn.active {
+            background: #1a73e8;
+            color: #fff;
+        }
+        .lang-section { display: none; }
+        .lang-section.active { display: block; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        code { background: #f4f4f4; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 0.95em;
+        }
+        th, td {
+            text-align: left;
+            padding: 10px 12px;
+            border: 1px solid #e5e7eb;
+        }
+        th {
+            background-color: #f8fafc;
+            font-weight: 600;
+        }
+        a { color: #1a73e8; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #eee; font-size: 0.85em; color: #777; text-align: center; }
+    </style>
 </head>
 <body>
-<div class="wrap">
+<div class="container">
+    <h1>Privacy Policy / Политика конфиденциальности</h1>
+    <div class="meta">Find the Impostor / «Найди импостера» &bull; Package ID: <code>com.sharfikdev.imposter</code> &bull; Last updated: December 12, 2026</div>
 
-<header>
-  <svg class="key" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-    <path d="M32 5.5 C38.8 5.5 43.2 11.2 45.7 19 C48.2 26.9 48.8 36 47.6 44.2 C47 48.5 45.2 51.6 41.2 53 L22.8 53 C18.8 51.6 17 48.5 16.4 44.2 C15.2 36 15.8 26.9 18.3 19 C20.8 11.2 25.2 5.5 32 5.5 Z" fill="#10131F" stroke="#6366F1" stroke-opacity=".8"/>
-    <path d="M32 13.5 C36.9 13.5 40.5 17.9 41.5 24 C42.4 29.7 41.5 37.3 38.1 43.6 C36.5 46.6 34.5 48.5 32 48.5 C29.5 48.5 27.5 46.6 25.9 43.6 C22.5 37.3 21.6 29.7 22.5 24 C23.5 17.9 27.1 13.5 32 13.5 Z" fill="#04050A"/>
-    <path d="M32 24.2a3.3 3.3 0 0 1 3.3 3.3c0 1.5-.75 2.5-1.55 3.05l1.05 6.05h-5.6l1.05-6.05c-.8-.55-1.55-1.55-1.55-3.05A3.3 3.3 0 0 1 32 24.2Z" fill="#C084FC"/>
-  </svg>
-  <h1>Privacy Policy / Политика конфиденциальности</h1>
-  <div class="sub">Find the Impostor / «Найди импостера» · com.sharfikdev.imposter</div>
-</header>
+    <div class="tabs">
+        <button class="tab-btn active" onclick="showLang('en', this)">English</button>
+        <button class="tab-btn" onclick="showLang('ru', this)">Русский</button>
+    </div>
 
-<div class="langbar">
-  <button id="btn-en" onclick="pick('en')">English</button>
-  <button id="btn-ru" onclick="pick('ru')">Русский</button>
+    <!-- ENGLISH -->
+    <div id="lang-en" class="lang-section active">
+        <h2>1. Introduction</h2>
+        <p>This policy explains how data is handled in the mobile app <strong>Find the Impostor</strong> (package ID <code>com.sharfikdev.imposter</code>) and its web version. The app developer: <strong>sharfik.dev</strong>. By installing or using the app you agree to this policy; if you do not agree, please do not use the app.</p>
+
+        <h2>2. Summary — The Essentials</h2>
+        <ul>
+            <li>The app has <strong>no accounts and no developer-owned servers</strong>: game progress and player names live only on your device.</li>
+            <li>We <strong>do not collect</strong> your real name, phone number, email address, financial/payment details, GPS location, contacts, photos, or files.</li>
+            <li>Player names you enter <strong>never leave the device</strong>.</li>
+            <li>Data is processed only by third-party <strong>analytics (AppMetrica)</strong> to improve stability and <strong>advertising partners</strong> (Yandex Mobile Ads in Russia/Belarus, Appodeal elsewhere) to serve ads.</li>
+            <li>AdMob (Google) is fully excluded from the app build.</li>
+            <li>The region used to pick the ad provider is derived locally from the SIM card, mobile network, and device language — <strong>no IP lookups and no GPS</strong> by the app itself.</li>
+        </ul>
+
+        <h2>3. Data We Do NOT Collect</h2>
+        <ul>
+            <li>No sign-up or accounts — we never receive your name, email, or phone number.</li>
+            <li>No financial data or purchase history.</li>
+            <li>No precise or approximate GPS location — the app requests no location permissions.</li>
+            <li>Camera, microphone, contacts, SMS, files, and phone numbers are never requested or used.</li>
+        </ul>
+
+        <h2>4. Data Stored Locally on Your Device</h2>
+        <p>To run the game, the app stores <strong>on the device</strong> (local storage / app settings):</p>
+        <ul>
+            <li>the interface language;</li>
+            <li>player names (free-form, entered by you — typically friends' first names or nicknames);</li>
+            <li>game rule settings (impostor count, timer, last chance, etc.);</li>
+            <li>unlock status of bonus packs and temporary VIP access expiry.</li>
+        </ul>
+        <p>This data is <strong>never transmitted by us to anyone</strong> and is erased when you uninstall the app or clear its data. Vibration on role reveal is a local feature and involves no data.</p>
+
+        <h2>5. App Permissions</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Permission</th>
+                    <th>Why</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>INTERNET</code></td>
+                    <td>Loading ads and sending encrypted analytics/crash reports.</td>
+                </tr>
+                <tr>
+                    <td><code>ACCESS_NETWORK_STATE</code></td>
+                    <td>Checking connectivity so ads are not requested while offline.</td>
+                </tr>
+                <tr>
+                    <td><code>AD_ID</code> (<code>com.google.android.gms.permission.AD_ID</code>)</td>
+                    <td>Reading the device advertising ID (Google Advertising ID) — used by the analytics and ad SDKs (see sections 6 &amp; 7) for analytics, ad serving, frequency capping, and anti-fraud.</td>
+                </tr>
+                <tr>
+                    <td><code>VIBRATE</code></td>
+                    <td>A short vibration when a role is revealed — local game feedback.</td>
+                </tr>
+            </tbody>
+        </table>
+        <p><strong>Region detection:</strong> to choose the ad provider (Yandex for Russia/Belarus, Appodeal for the rest of the world) the app reads the SIM country, the mobile network country, and the device language. These are local sources: <strong>no IP lookups and no geolocation are performed by the app</strong>.</p>
+
+        <h2>6. Analytics and Diagnostics (AppMetrica)</h2>
+        <p>To improve app stability, fix crashes, and understand how game modes are used, the app integrates <strong>AppMetrica SDK</strong> (Yandex LLC). Privacy Policy: <a href="https://yandex.com/legal/confidential/" target="_blank">https://yandex.com/legal/confidential/</a>.</p>
+        <p>AppMetrica automatically and upon gameplay actions collects and processes the following anonymized technical data:</p>
+        <ul>
+            <li><strong>Device Identifiers and Technical Info:</strong> Device Advertising ID (Google Advertising ID), device model, OS version, system language, screen resolution, and IP address (for coarse country/region attribution).</li>
+            <li><strong>App Info and Performance:</strong> Crash logs and diagnostic performance metrics.</li>
+            <li><strong>App Activity:</strong> Anonymized in-game events (mode/pack selection, round starts, and in-app settings changes).</li>
+        </ul>
+        <p>All collected data is encrypted in transit and used strictly for analytics, debugging, and improving user experience. Financial data is not collected.</p>
+
+        <h2>7. Advertising and Third-Party SDKs</h2>
+        <p>The app is free and funded by advertising. There are two mutually exclusive ad partners, picked by region:</p>
+        <ul>
+            <li><strong>Yandex Mobile Ads</strong> — shown to users from Russia and Belarus. Privacy: <a href="https://yandex.com/legal/confidential/" target="_blank">yandex.com/legal/confidential</a>; SDK terms: <a href="https://yandex.com/legal/mobileads_sdk_agreement/" target="_blank">yandex.com/legal/mobileads_sdk_agreement</a>.</li>
+            <li><strong>Appodeal</strong> (mediation platform, SDK core) — shown to users in all other countries. Privacy: <a href="https://appodeal.com/privacy-policy/" target="_blank">appodeal.com/privacy-policy</a>.</li>
+        </ul>
+        <p><strong>AdMob (Google Ads SDK, play-services-ads) is fully excluded</strong> from the build dependencies and disabled programmatically at the Appodeal level.</p>
+        <p>When serving ads, partners may process:</p>
+        <ul>
+            <li>the device advertising ID;</li>
+            <li>IP address (necessarily transmitted when ad content is requested) and country/city derived from it (approximate location);</li>
+            <li>device characteristics: model, OS version, language, screen size;</li>
+            <li>ad impression/click events and SDK diagnostics (for frequency capping, anti-fraud, and reporting).</li>
+        </ul>
+        <p>You can limit ad personalization or reset your advertising ID on Android via <em>“Settings → Google → Ads”</em>. After resetting the advertising ID, ads will still be shown, just less relevant.</p>
+        <p><strong>The web version</strong> (browser) connects no third-party ad networks or analytics: its “ads” are a local placeholder screen with no data transmission.</p>
+
+        <h2>8. Legal Bases and Your Rights (GDPR/CCPA and Similar)</h2>
+        <p>Local data is processed to perform our contract with you (making the game work). Data processing by analytics and ad partners relies on your consents/settings and their legitimate interests as described in their policies.</p>
+        <p>You have rights of access, rectification, erasure, objection, and data portability (GDPR), and the rights to know/delete/opt out of “sale” (CCPA). We do not “sell” personal data. For local data, simply uninstall the app; for analytics/ad partners' data, reset your advertising ID or contact us via section 12.</p>
+
+        <h2>9. Children</h2>
+        <p>The app is not directed at children under 13 (or the minimum digital consent age in your country) and is not intended for them. We do not knowingly collect children's data; if we learn such data was collected, we will delete it.</p>
+
+        <h2>10. Security</h2>
+        <p>Game data never leaves the device. Only AppMetrica and the ad SDKs make network requests, strictly encrypted over HTTPS/TLS. We store nothing on personal servers outside your phone.</p>
+
+        <h2>11. Changes to This Policy</h2>
+        <p>We may update this policy from time to time. The current version is always published on this page with the updated date at the top.</p>
+
+        <h2>12. Contact</h2>
+        <p>Questions, data requests, or complaints: <a href="mailto:sharfik.dev@gmail.com"><strong>sharfik.dev@gmail.com</strong></a><br>
+        Developer: <strong>sharfik.dev</strong></p>
+    </div>
+
+    <!-- RUSSIAN -->
+    <div id="lang-ru" class="lang-section">
+        <h2>1. Введение</h2>
+        <p>Настоящая политика описывает, как обрабатываются данные в мобильном приложении <strong>«Найди импостера»</strong> (идентификатор пакета <code>com.sharfikdev.imposter</code>) и его веб-версии. Разработчик приложения: <strong>sharfik.dev</strong>. Устанавливая или используя приложение, вы соглашаетесь с этой политикой. Если вы с ней не согласны — не используйте приложение.</p>
+
+        <h2>2. Кратко — самое главное</h2>
+        <ul>
+            <li>Приложение <strong>не имеет аккаунтов и личных серверов разработчика</strong>: игровой прогресс и имена участников хранятся только на вашем устройстве.</li>
+            <li>Мы <strong>не собираем</strong> ваше реальное имя, телефон, email, финансовые/платежные данные, геолокацию (GPS), контакты, фото или файлы.</li>
+            <li>Имена игроков, которые вы вводите, <strong>не покидают устройство</strong>.</li>
+            <li>Передача обезличенных технических данных осуществляется только <strong>аналитическому сервису (AppMetrica)</strong> для исправления ошибок и <strong>рекламным партнёрам</strong> (Yandex Mobile Ads в РФ/РБ, Appodeal в остальных странах) для показа объявлений.</li>
+            <li>AdMob (Google) полностью исключён из сборки приложения.</li>
+            <li>Регион для выбора рекламного провайдера определяется локально по SIM-карте, мобильной сети и языку устройства — <strong>без IP-запросов и без GPS</strong> со стороны приложения.</li>
+        </ul>
+
+        <h2>3. Данные, которые мы НЕ собираем</h2>
+        <ul>
+            <li>Регистрация и аккаунты отсутствуют — мы не получаем ваше имя, e-mail или телефон.</li>
+            <li>Финансовые данные и история покупок не собираются.</li>
+            <li>Точное или приблизительное GPS-местоположение — приложение не запрашивает GPS-разрешений.</li>
+            <li>Камера, микрофон, контакты, SMS, файлы и телефонные номера не запрашиваются и не используются.</li>
+        </ul>
+
+        <h2>4. Данные, хранящиеся локально на устройстве</h2>
+        <p>Для работы игры приложение сохраняет <strong>на устройстве</strong> (локальное хранилище / настройки приложения):</p>
+        <ul>
+            <li>язык интерфейса;</li>
+            <li>имена игроков (произвольные, вводите вы сами — обычно имена или псевдонимы друзей);</li>
+            <li>настройки правил игры (число самозванцев, таймер, «последний шанс» и т.д.);</li>
+            <li>статусы разблокировок бонусных наборов и сроки временного VIP-доступа.</li>
+        </ul>
+        <p>Эти данные <strong>никогда не передаются нами кому-либо</strong> и удаляются при удалении приложения или очистке его данных. Вибрация при раскрытии роли — локальная функция и не связана с передачей данных.</p>
+
+        <h2>5. Разрешения приложения</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Разрешение</th>
+                    <th>Зачем</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>INTERNET</code></td>
+                    <td>Загрузка рекламных объявлений и отправка зашифрованной аналитики/отчётов о сбоях.</td>
+                </tr>
+                <tr>
+                    <td><code>ACCESS_NETWORK_STATE</code></td>
+                    <td>Проверка наличия сети, чтобы не пытаться загружать рекламу в офлайне.</td>
+                </tr>
+                <tr>
+                    <td><code>AD_ID</code> (<code>com.google.android.gms.permission.AD_ID</code>)</td>
+                    <td>Чтение рекламного идентификатора устройства (Google Advertising ID) — используется SDK аналитики и рекламы (см. разделы 6 и 7) для аналитики, показа объявлений, частотных ограничений и антифрода.</td>
+                </tr>
+                <tr>
+                    <td><code>VIBRATE</code></td>
+                    <td>Короткая вибрация при раскрытии роли — локальная игровая обратная связь.</td>
+                </tr>
+            </tbody>
+        </table>
+        <p><strong>Определение региона:</strong> чтобы выбрать рекламного провайдера (Яндекс для России/Беларуси, Appodeal для остальных стран), приложение проверяет страну SIM-карты, страну мобильного оператора и язык устройства. Это локальные источники: <strong>ни IP-запросов, ни геолокации при этом не выполняется</strong>.</p>
+
+        <h2>6. Аналитика и диагностика (AppMetrica)</h2>
+        <p>Для улучшения стабильности приложения, исправления вылетов и анализа популярности игровых режимов в приложение интегрирован сервис <strong>AppMetrica SDK</strong> (ООО «Яндекс»). Политика конфиденциальности: <a href="https://yandex.ru/legal/confidential/" target="_blank">https://yandex.ru/legal/confidential/</a>.</p>
+        <p>AppMetrica автоматически и при совершении игровых действий собирает и обрабатывает следующие обезличенные технические данные:</p>
+        <ul>
+            <li><strong>Идентификаторы и технические данные устройства:</strong> рекламный идентификатор (Google Advertising ID), модель устройства, версия ОС, язык системы, разрешение экрана и IP-адрес (для определения региона/страны).</li>
+            <li><strong>Сведения о работе приложения и сбоях:</strong> журналы ошибок (Crash logs) и диагностические показатели производительности.</li>
+            <li><strong>История действий в приложении:</strong> обезличенные внутриигровые события (выбор режимов/наборов слов, запуск раундов, изменение настроек игры и интерфейса).</li>
+        </ul>
+        <p>Данные передаются в зашифрованном виде и используются исключительно в целях аналитики, отладки и улучшения игрового процесса. Финансовые данные не собираются.</p>
+
+        <h2>7. Реклама и сторонние SDK</h2>
+        <p>Приложение бесплатно и финансируется рекламой. Подключены два рекламных партнёра (взаимоисключающие, по региону):</p>
+        <ul>
+            <li><strong>Yandex Mobile Ads</strong> — показывается пользователям из России и Беларуси. Политика: <a href="https://yandex.ru/legal/confidential/" target="_blank">yandex.ru/legal/confidential</a>; условия SDK: <a href="https://yandex.ru/legal/mobileads_sdk_agreement/" target="_blank">yandex.ru/legal/mobileads_sdk_agreement</a>.</li>
+            <li><strong>Appodeal</strong> (медийная платформа, ядро SDK) — показывается пользователям остальных стран. Политика: <a href="https://appodeal.com/privacy-policy/" target="_blank">appodeal.com/privacy-policy</a>.</li>
+        </ul>
+        <p><strong>AdMob (Google Ads SDK, play-services-ads) полностью исключён</strong> из зависимостей сборки и отключён программно на уровне Appodeal.</p>
+        <p>При показе рекламы партнёры могут обрабатывать:</p>
+        <ul>
+            <li>рекламный идентификатор устройства (Advertising ID);</li>
+            <li>IP-адрес (неизбежно передаётся при сетевом запросе рекламы) и производные от него страна/город (приблизительное местоположение);</li>
+            <li>характеристики устройства: модель, версия ОС, язык, размер экрана;</li>
+            <li>события показов/кликов рекламы и диагностику SDK (для частотных ограничений, антифрода и отчётности).</li>
+        </ul>
+        <p>Персонализацию рекламы можно ограничить или сбросить рекламный ID на Android в меню <em>«Настройки → Google → Реклама»</em>. При сбросе рекламного ID объявления продолжат показываться, но станут менее релевантными.</p>
+        <p><strong>Веб-версия</strong> (браузерная) не подключает сторонние рекламные сети и аналитику: «реклама» в ней имитируется локальным экраном-заглушкой без передачи данных.</p>
+
+        <h2>8. Правовые основания и ваши права (GDPR/CCPA и др.)</h2>
+        <p>Локальные данные обрабатываются для исполнения договора с вами (работа игры). Обработка данных аналитическим сервисом и рекламными партнёрами осуществляется на основании ваших согласий/настроек и их законных интересов, как описано в их политиках.</p>
+        <p>Вы имеете право доступа, исправления, удаления, возражения и переносимости данных (GDPR), а также право знать/удалить/отказаться от «продажи» данных (CCPA). Мы не «продаём» персональные данные. По локальным данным достаточно удалить приложение; по данным аналитики и рекламных партнёров — сбросить рекламный ID или связаться с нами по контактам из раздела 12.</p>
+
+        <h2>9. Дети</h2>
+        <p>Приложение не предназначено для детей младше 13 лет (или минимального возраста, установленного законом вашей страны) и не направлено на них. Мы сознательно не собираем данные детей; если узнаем о таком сборе — удалим данные.</p>
+
+        <h2>10. Безопасность</h2>
+        <p>Игровые данные не покидают устройство. Сетевые запросы выполняют только AppMetrica и рекламные SDK в зашифрованном виде по HTTPS/TLS. Мы не храним ничего на личных серверах за пределами вашего телефона.</p>
+
+        <h2>11. Изменения политики</h2>
+        <p>Мы можем обновлять эту политику (например, при смене рекламных партнёров). Актуальная версия всегда опубликована на этой странице с датой обновления наверху.</p>
+
+        <h2>12. Контакты</h2>
+        <p>Вопросы, запросы по данным, жалобы: <a href="mailto:sharfik.dev@gmail.com"><strong>sharfik.dev@gmail.com</strong></a><br>
+        Разработчик: <strong>sharfik.dev</strong></p>
+    </div>
+
+    <footer>
+        Find the Impostor / «Найди импостера» &bull; <code>com.sharfikdev.imposter</code> &bull; &copy; 2026 sharfik.dev
+    </footer>
 </div>
-<div class="note">Last updated / Дата обновления: December 3, 2026 / 3 декабря 2026</div>
 
-<!-- ============================ EN ============================ -->
-<div lang="en">
-  <h2><span class="n">1.</span> Introduction</h2>
-  <p>This policy explains how data is handled in the mobile app <b>Find the Impostor</b> (package ID <b>com.sharfikdev.imposter</b>) and its web version. The app developer: <span class="mail">sharfik.dev</span>. By installing or using the app you agree to this policy; if you do not agree, please do not use the app.</p>
-
-  <h2><span class="n">2.</span> Summary — the essentials</h2>
-  <div class="card"><ul>
-    <li>The app has <b>no accounts and no servers of its own</b>: game data lives only on your device.</li>
-    <li>We <b>do not collect</b> your name, phone number, GPS location, contacts, photos or files, and we do not track you ourselves.</li>
-    <li>Player names you enter <b>never leave the device</b>.</li>
-    <li>The only data sharing is with <b>advertising partners</b> (Yandex Mobile Ads in Russia/Belarus, Appodeal elsewhere) to serve ads.</li>
-    <li>AdMob (Google) is fully excluded from the app build.</li>
-    <li>The region used to pick the ad provider is derived from the SIM card, mobile network and device language — <b>no IP lookups and no GPS</b> by the app itself.</li>
-  </ul></div>
-
-  <h2><span class="n">3.</span> Data we do NOT collect</h2>
-  <ul>
-    <li>No sign-up/accounts — we never receive your name, e-mail or phone number.</li>
-    <li>No first-party analytics or telemetry; the app has no server of its own.</li>
-    <li>No precise or approximate location — the app requests no location permissions and does not resolve your location from IP itself.</li>
-    <li>Camera, microphone, contacts, SMS, files and phone numbers are never requested or used.</li>
-  </ul>
-
-  <h2><span class="n">4.</span> Data stored locally on your device</h2>
-  <p>To run the game, the app stores <b>on the device</b> (local storage/app settings):</p>
-  <ul>
-    <li>the interface language;</li>
-    <li>player names (free-form, entered by you — typically friends’ first names or nicknames);</li>
-    <li>game rule settings (impostor count, timer, last chance, etc.);</li>
-    <li>unlock status of paid/bonus packs and VIP access expiry.</li>
-  </ul>
-  <p>This data is <b>never transmitted by us to anyone</b> and is erased when you uninstall the app or clear its data. Vibration on role reveal is a local feature and involves no data.</p>
-
-  <h2><span class="n">5.</span> App permissions</h2>
-  <table>
-    <tr><th>Permission</th><th>Why</th></tr>
-    <tr><td>INTERNET</td><td>Loading ads and their content.</td></tr>
-    <tr><td>ACCESS_NETWORK_STATE</td><td>Checking connectivity so ads are not requested while offline.</td></tr>
-    <tr><td>AD_ID (com.google.android.gms.permission.AD_ID)</td><td>Reading the device advertising ID (Google Advertising ID) — used by the ad SDKs (see section 6) for ad serving, frequency capping and anti-fraud. Technically the read is performed by the play-services-ads-identifier library.</td></tr>
-    <tr><td>VIBRATE</td><td>A short vibration when a role is revealed — game feedback.</td></tr>
-  </table>
-  <p><b>Region detection:</b> to choose the ad provider (Yandex for Russia/Belarus, Appodeal for the rest of the world) the app reads the SIM country, the mobile network country and the device language. These are local sources: <b>no IP lookups and no geolocation are performed</b>.</p>
-
-  <h2><span class="n">6.</span> Advertising and third-party SDKs</h2>
-  <p>The app is free and funded by advertising. There are two mutually exclusive ad partners, picked by region:</p>
-  <ul>
-    <li><b>Yandex Mobile Ads</b> — shown to users from Russia and Belarus. The SDK uses Yandex AppMetrica internally. Privacy: <a href="https://yandex.com/legal/confidential/" rel="noopener" target="_blank">yandex.com/legal/confidential</a>; SDK terms: <a href="https://yandex.com/legal/mobileads_sdk_agreement/en/" rel="noopener" target="_blank">yandex.com/legal/mobileads_sdk_agreement</a>.</li>
-    <li><b>Appodeal</b> (mediation platform, SDK core) — shown to users in all other countries. Privacy: <a href="https://www.appodeal.com/privacy-policy" rel="noopener" target="_blank">appodeal.com/privacy-policy</a>.</li>
-  </ul>
-  <p><b>AdMob (Google Ads SDK, play-services-ads) is fully excluded</b> from the build dependencies and disabled programmatically at the Appodeal level.</p>
-  <p>When serving ads, partners may process:</p>
-  <ul>
-    <li>the device advertising ID;</li>
-    <li>IP address (necessarily transmitted when ad content is requested) and country/city derived from it (approximate location);</li>
-    <li>device characteristics: model, OS version, language, screen size;</li>
-    <li>ad impression/click events (for frequency capping, anti-fraud and reporting).</li>
-  </ul>
-  <p>We do not control how these partners process data — see their policies (links above) for details and legal bases. You can limit ad personalization: on Android use “Settings → Google → Ads” (reset/delete the advertising ID) and <a href="https://adssettings.google.com" rel="noopener" target="_blank">adssettings.google.com</a>. After resetting the advertising ID ads will still be shown, just less relevant.</p>
-  <p><b>The web version</b> (browser) connects no third-party ad networks: its “ads” are a local placeholder screen with no data transmission.</p>
-
-  <h2><span class="n">7.</span> Legal bases and your rights (GDPR/CCPA and similar)</h2>
-  <p>Local data is processed to perform our contract with you (making the game work). Data processing by ad partners relies on your consents/settings and their legitimate interests as described in their policies.</p>
-  <p>You have rights of access, rectification, erasure, objection and data portability (GDPR), and the rights to know/delete/opt out of “sale” (CCPA). We do not “sell” personal data. Requests: use the contact in section 11 — for local data simply uninstall the app; for ad partners’ data reset your advertising ID and contact the partners.</p>
-
-  <h2><span class="n">8.</span> Children</h2>
-  <p>The app is not directed at children under 13 (or the minimum digital consent age in your country) and is not intended for them. We do not knowingly collect children’s data; if we learn such data was collected, we will delete it. Parents: please use parental controls on the device.</p>
-
-  <h2><span class="n">9.</span> Security</h2>
-  <p>Game data never leaves the device. Only the ad SDKs make network requests, over HTTPS. We store nothing outside your phone, so game data can only be compromised together with the device itself.</p>
-
-  <h2><span class="n">10.</span> Changes to this policy</h2>
-  <p>We may update this policy (for example, if ad partners change). The current version is always here; see the date at the top. Material changes will be announced in the app listing.</p>
-
-  <h2><span class="n">11.</span> Contact</h2>
-  <div class="card">Questions, data requests, complaints: <a class="mail" href="/cdn-cgi/l/email-protection#b4c7dcd5c6d2dddf9ad0d1c2f4d3d9d5ddd89ad7dbd9"><span class="__cf_email__" data-cfemail="37445f5645515e5c1953524177505a565e5b1954585a">[email&#160;protected]</span></a><br>Developer: <span class="mail">sharfik.dev</span></div>
-</div>
-
-<!-- ============================ RU ============================ -->
-<div lang="ru">
-  <h2><span class="n">1.</span> Введение</h2>
-  <p>Настоящая политика описывает, как обрабатываются данные в мобильном приложении <b>«Найди импостера»</b> (идентификатор пакета <b>com.sharfikdev.imposter</b>) и его веб-версии. Разработчик приложения: <span class="mail">sharfik.dev</span>. Устанавливая или используя приложение, вы соглашаетесь с этой политикой. Если вы с ней не согласны — не используйте приложение.</p>
-
-  <h2><span class="n">2.</span> Кратко — самое главное</h2>
-  <div class="card"><ul>
-    <li>Приложение <b>не имеет аккаунтов и собственных серверов</b>: игровые данные хранятся только на вашем устройстве.</li>
-    <li>Мы <b>не собираем</b> имя, телефон, геолокацию (GPS), контакты, фото, файлы и не отслеживаем вас сами.</li>
-    <li>Имена игроков, которые вы вводите, <b>не покидают устройство</b>.</li>
-    <li>Единственная передача данных — <b>рекламным партнёрам</b> (Yandex Mobile Ads в РФ/РБ, Appodeal в остальных странах) для показа объявлений.</li>
-    <li>AdMob (Google) полностью исключён из сборки приложения.</li>
-    <li>Регион для выбора рекламного провайдера определяется по SIM-карте, мобильной сети и языку устройства — <b>без IP-запросов и без GPS</b> со стороны приложения.</li>
-  </ul></div>
-
-  <h2><span class="n">3.</span> Данные, которые мы НЕ собираем</h2>
-  <ul>
-    <li>Регистрация/аккаунты — их нет; мы не получаем ваше имя, e-mail или телефон.</li>
-    <li>Собственная аналитика и телеметрия — отсутствуют; у приложения нет собственного сервера.</li>
-    <li>Точное или приблизительное местоположение — приложение не запрашивает GPS-разрешений и само не определяет локацию по IP.</li>
-    <li>Камера, микрофон, контакты, SMS, файлы, телефонные номера — не запрашиваются и не используются.</li>
-  </ul>
-
-  <h2><span class="n">4.</span> Данные, хранящиеся локально на устройстве</h2>
-  <p>Для работы игры приложение сохраняет <b>на устройстве</b> (локальное хранилище/настройки приложения):</p>
-  <ul>
-    <li>язык интерфейса;</li>
-    <li>имена игроков (произвольные, вводите вы сами — обычно имена или псевдонимы друзей);</li>
-    <li>настройки правил игры (число самозванцев, таймер, «последний шанс» и т.д.);</li>
-    <li>статусы разблокировок платных/бонусных наборов и сроки VIP-доступа.</li>
-  </ul>
-  <p>Эти данные <b>никогда не передаются нами кому-либо</b> и удаляются при удалении приложения или очистке его данных. Вибрация при раскрытии роли — локальная функция, не связана с данными.</p>
-
-  <h2><span class="n">5.</span> Разрешения приложения</h2>
-  <table>
-    <tr><th>Разрешение</th><th>Зачем</th></tr>
-    <tr><td>INTERNET</td><td>Загрузка рекламных объявлений и их содержимого.</td></tr>
-    <tr><td>ACCESS_NETWORK_STATE</td><td>Проверка наличия сети, чтобы не пытаться показывать рекламу в офлайне.</td></tr>
-    <tr><td>AD_ID (com.google.android.gms.permission.AD_ID)</td><td>Чтение рекламного идентификатора устройства (Google Advertising ID) — используется рекламными SDK (см. раздел 6) для показа объявлений, частотных ограничений и антифрода. Технически чтение выполняет библиотека play-services-ads-identifier.</td></tr>
-    <tr><td>VIBRATE</td><td>Короткая вибрация при раскрытии роли — игровая обратная связь.</td></tr>
-  </table>
-  <p><b>Определение региона:</b> чтобы выбрать рекламного провайдера (Яндекс для России/Беларуси, Appodeal для остальных стран), приложение смотрит страну SIM-карты, страну мобильного оператора и язык устройства. Это локальные источники: <b>ни IP-запросов, ни геолокации при этом не выполняется</b>.</p>
-
-  <h2><span class="n">6.</span> Реклама и сторонние SDK</h2>
-  <p>Приложение бесплатно и финансируется рекламой. Подключены два рекламных партнёра (взаимоисключающие, по региону):</p>
-  <ul>
-    <li><b>Yandex Mobile Ads</b> — показывается пользователям из России и Беларуси. Внутри SDK для корректной работы используется Yandex AppMetrica. Политика: <a href="https://yandex.com/legal/confidential/" rel="noopener" target="_blank">yandex.com/legal/confidential</a>; условия SDK: <a href="https://yandex.com/legal/mobileads_sdk_agreement/en/" rel="noopener" target="_blank">yandex.com/legal/mobileads_sdk_agreement</a>.</li>
-    <li><b>Appodeal</b> (медийная платформа, ядро SDK) — показывается пользователям остальных стран. Политика: <a href="https://www.appodeal.com/privacy-policy" rel="noopener" target="_blank">appodeal.com/privacy-policy</a>.</li>
-  </ul>
-  <p><b>AdMob (Google Ads SDK, play-services-ads) полностью исключён</b> из зависимостей сборки и отключён программно на уровне Appodeal.</p>
-  <p>При показе рекламы партнёры могут обрабатывать:</p>
-  <ul>
-    <li>рекламный идентификатор устройства (Advertising ID);</li>
-    <li>IP-адрес (неизбежно передаётся при сетевом запросе рекламы) и производные от него страна/город (приблизительное местоположение);</li>
-    <li>характеристики устройства: модель, версия ОС, язык, размер экрана;</li>
-    <li>события показов/кликов рекламы (для частотных ограничений, антифрода и отчётности).</li>
-  </ul>
-  <p>Мы не контролируем обработку данных этими партнёрами — детали и основания смотрите в их политиках по ссылкам выше. Персонализацию рекламы можно ограничить: Android — «Настройки → Google → Реклама» (сброс/удаление рекламного ID), а также <a href="https://adssettings.google.com" rel="noopener" target="_blank">adssettings.google.com</a>. При сбросе рекламного ID объявления продолжат показываться, но станут менее релевантными.</p>
-  <p><b>Веб-версия</b> (браузерная) не подключает сторонние рекламные сети: «реклама» в ней имитируется локальным экраном-заглушкой без передачи данных.</p>
-
-  <h2><span class="n">7.</span> Правовые основания и ваши права (GDPR/CCPA и др.)</h2>
-  <p>Локальные данные обрабатываются для исполнения договора с вами (работа игры). Обработка данных рекламными партнёрами — на основании ваших согласий/настроек и их легитимных интересов, как описано в их политиках.</p>
-  <p>Вы имеете право доступа, исправления, удаления, возражения и переносимости данных (GDPR), а также право знать/удалить/отказаться от «продажи» данных (CCPA). Мы не «продаём» персональные данные. Запросы — на контакт из раздела 11: по локальным данным достаточно удалить приложение; по данным рекламных партнёров — сбросить рекламный ID и обратиться к партнёрам.</p>
-
-  <h2><span class="n">8.</span> Дети</h2>
-  <p>Приложение не предназначено для детей младше 13 лет (или минимального возраста, установленного законом вашей страны) и не направлено на них. Мы сознательно не собираем данные детей; если узнаем о таком сборе — удалим данные. Родители: используйте настройки семейного контроля на устройстве.</p>
-
-  <h2><span class="n">9.</span> Безопасность</h2>
-  <p>Игровые данные не покидают устройство. Сетевые запросы выполняют только рекламные SDK по HTTPS. Мы не храним ничего «за пределами» вашего телефона, поэтому утечка игровых данных возможна только вместе с компрометацией самого устройства.</p>
-
-  <h2><span class="n">10.</span> Изменения политики</h2>
-  <p>Мы можем обновлять эту политику (например, при смене рекламных партнёров). Актуальная версия всегда здесь; дата наверху страницы. Существенные изменения анонсируются в описании приложения.</p>
-
-  <h2><span class="n">11.</span> Контакты</h2>
-  <div class="card">Вопросы, запросы по данным, жалобы: <a class="mail" href="/cdn-cgi/l/email-protection#0d7e656c7f6b64662369687b4d6a606c6461236e6260"><span class="__cf_email__" data-cfemail="1b68737a697d7270357f7e6d5b7c767a727735787476">[email&#160;protected]</span></a><br>Разработчик: <span class="mail">sharfik.dev</span></div>
-</div>
-
-<div class="foot">Find the Impostor / «Найди импостера» · com.sharfikdev.imposter · 2026</div>
-</div>
-
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-/* Показать один язык или оба (по умолчанию — оба, для печати и без JS). */
-function pick(l){
-  var b=document.body,cls=l==='ru'?'only-ru':'only-en';
-  if(b.classList.contains(cls)){b.classList.remove(cls);}else{b.classList.add(cls);}
-  document.getElementById('btn-ru').classList.toggle('on',b.classList.contains('only-ru'));
-  document.getElementById('btn-en').classList.toggle('on',b.classList.contains('only-en'));
-}
+<script>
+    function showLang(lang, btn) {
+        document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+        document.getElementById('lang-' + lang).classList.add('active');
+        btn.classList.add('active');
+    }
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a64d10ebc8a1331a',t:'MTc5NjQxMDk1Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a64d10ebc8a1331a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
